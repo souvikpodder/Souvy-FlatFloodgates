@@ -12,15 +12,7 @@
         "NewMaterialName": "Paper_white.Whitepaws"
       },
       {
-        "MaterialName": "Paper.Emberpelts",
-        "NewMaterialName": "Paper_white.Whitepaws"
-      },
-      {
         "MaterialName": "PaintedMetal.Folktails",
-        "NewMaterialName": "PaintedMetal.Whitepaws"
-      },
-      {
-        "MaterialName": "PaintedMetal.Emberpelts",
         "NewMaterialName": "PaintedMetal.Whitepaws"
       },
       {
@@ -28,15 +20,7 @@
         "NewMaterialName": "Details.Whitepaws"
       },
       {
-        "MaterialName": "Details.Emberpelts",
-        "NewMaterialName": "Details.Whitepaws"
-      },
-      {
         "MaterialName": "BaseWood_White.Folktails",
-        "NewMaterialName": "BaseWood_White.Folktails"
-      },
-      {
-        "MaterialName": "BaseWood_White.Emberpelts",
         "NewMaterialName": "BaseWood_White.Folktails"
       },
       {
@@ -44,15 +28,7 @@
         "NewMaterialName": "Pink_wood.Whitepaws"
       },
       {
-        "MaterialName": "BaseWood_Brown.Emberpelts",
-        "NewMaterialName": "Pink_wood.Whitepaws"
-      },
-      {
         "MaterialName": "IrregularPlanks_Brown.Folktails",
-        "NewMaterialName": "Pink_wood.Whitepaws"
-      },
-      {
-        "MaterialName": "IrregularPlanks_Brown.Emberpelts",
         "NewMaterialName": "Pink_wood.Whitepaws"
       },
       {
@@ -61,10 +37,6 @@
       },
       {
         "MaterialName": "BaseMetal.Folktails",
-        "NewMaterialName": "BaseMetal_Gold.Whitepaws"
-      },
-      {
-        "MaterialName": "BaseMetal.Emberpelts",
         "NewMaterialName": "BaseMetal_Gold.Whitepaws"
       },
       {
