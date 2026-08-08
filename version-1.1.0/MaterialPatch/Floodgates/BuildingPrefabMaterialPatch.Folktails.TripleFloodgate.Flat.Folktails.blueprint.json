@@ -1,0 +1,52 @@
+{
+  "BuildingPrefabMaterialPatchSpec": {
+    "FactionID": "Folktails",
+    "PrefabName": "TripleFloodgate.Flat.Folktails",
+    "MaterialEntries": [
+      {
+        "MaterialName": "WindowsAtlas.Emberpelts",
+        "NewMaterialName": "WindowsAtlas.Folktails"
+      },
+      {
+        "MaterialName": "Paper.Emberpelts",
+        "NewMaterialName": "Paper.Folktails"
+      },
+      {
+        "MaterialName": "PaintedMetal.Emberpelts",
+        "NewMaterialName": "PaintedMetal.Folktails"
+      },
+      {
+        "MaterialName": "Details.Emberpelts",
+        "NewMaterialName": "Details.Folktails"
+      },
+      {
+        "MaterialName": "BaseWood_White.Emberpelts",
+        "NewMaterialName": "BaseWood_White.Folktails"
+      },
+      {
+        "MaterialName": "BaseWood_Brown.Emberpelts",
+        "NewMaterialName": "BaseWood_Brown.Folktails"
+      },
+      {
+        "MaterialName": "IrregularPlanks_Brown.Emberpelts",
+        "NewMaterialName": "IrregularPlanks_Brown.Folktails"
+      },
+      {
+        "MaterialName": "ThatchedRoof.Emberpelts",
+        "NewMaterialName": "ThatchedRoof.Folktails"
+      },
+      {
+        "MaterialName": "BaseMetal.Emberpelts",
+        "NewMaterialName": "BaseMetal.Folktails"
+      },
+      {
+        "MaterialName": "BaseWoodCommon",
+        "NewMaterialName": "BaseWood_Brown.Folktails"
+      },
+      {
+        "MaterialName": "BaseWoodCommon_Amber",
+        "NewMaterialName": "BaseWood_Brown.Folktails"
+      }
+    ]
+  }
+}
