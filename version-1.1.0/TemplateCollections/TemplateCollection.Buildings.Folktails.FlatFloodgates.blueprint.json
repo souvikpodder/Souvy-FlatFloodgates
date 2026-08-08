@@ -1,0 +1,10 @@
+{
+  "TemplateCollectionSpec": {
+    "CollectionId": "CustomBuildings.Folktails",
+    "Blueprints#append": [
+      "Buildings/Landscaping/Floodgate.Flat/Floodgate.Flat.Folktails.blueprint",
+      "Buildings/Landscaping/Floodgate.Flat/DoubleFloodgate.Flat.Folktails.blueprint",
+      "Buildings/Landscaping/Floodgate.Flat/TripleFloodgate.Flat.Folktails.blueprint"
+    ]
+  }
+}

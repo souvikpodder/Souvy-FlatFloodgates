@@ -1,0 +1,9 @@
+{
+  "Name": "Souvy - Flat Floodgates",
+  "Version": "1.0.0",
+  "Id": "Souvy.FlatFloodgates",
+  "MinimumGameVersion": "1.1.0.0",
+  "Description": "Flat Top Floodgates for Folktails, IronTeeth, and Whitepaws that take exact 1, 2, and 3 height space and allow beavers to walk across.",
+  "RequiredMods": [],
+  "OptionalMods": []
+}

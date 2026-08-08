@@ -1,0 +1,27 @@
+{
+  "BlockObjectToolGroupSpec": {
+    "Id": "Subgroup_FlatFloodgates_Whitepaws",
+    "Order": 40,
+    "NameLocKey": "Souvy.Subgroup_FlatFloodgates_Whitepaws.DisplayName",
+    "Icon": "Buildings/Landscaping/Floodgate/FloodgateIcon",
+    "FallbackGroup": false
+  },
+  "ToolGroupChildrenSpec": {
+    "ChildrenToolsTemplateNames": [
+      "Floodgate.Flat.Whitepaws",
+      "DoubleFloodgate.Flat.Whitepaws",
+      "TripleFloodgate.Flat.Whitepaws"
+    ],
+    "ChildrenOrderedIds": [
+      "Floodgate.Flat.Whitepaws",
+      "DoubleFloodgate.Flat.Whitepaws",
+      "TripleFloodgate.Flat.Whitepaws"
+    ],
+    "DoNotIncludePlaceableToolGroup": true
+  },
+  "ParentToolGroupSpec": {
+    "ParentIds": [
+      "Damhouses"
+    ]
+  }
+}

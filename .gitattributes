@@ -1,0 +1,2 @@
+version-1.1.0/AssetBundles/emberpelts_win filter=lfs diff=lfs merge=lfs -text
+version-1.1.0/AssetBundles/emberpelts_mac filter=lfs diff=lfs merge=lfs -text

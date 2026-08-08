@@ -1,0 +1,6 @@
+ID,Text,Comment
+Building.Floodgate.Flat.DisplayName,Flat Floodgate (1x1),
+Building.DoubleFloodgate.Flat.DisplayName,Flat Double Floodgate (2x1),
+Building.TripleFloodgate.Flat.DisplayName,Flat Triple Floodgate (3x1),
+Building.Floodgate.Flat.Description,"A floodgate with a flat top that takes exact height space and allows beavers to walk across it.",
+Souvy.Subgroup_FlatFloodgates_Whitepaws.DisplayName,Whitepaws Flat Floodgates,

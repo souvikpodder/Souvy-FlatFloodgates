@@ -1,0 +1,10 @@
+{
+  "TemplateCollectionSpec": {
+    "CollectionId": "CustomBuildings.Whitepaws",
+    "Blueprints#append": [
+      "Buildings/Landscaping/Floodgate.Flat/Floodgate.Flat.Whitepaws.blueprint",
+      "Buildings/Landscaping/Floodgate.Flat/DoubleFloodgate.Flat.Whitepaws.blueprint",
+      "Buildings/Landscaping/Floodgate.Flat/TripleFloodgate.Flat.Whitepaws.blueprint"
+    ]
+  }
+}
